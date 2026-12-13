@@ -1,0 +1,410 @@
+[gd_scene format=3 uid="uid://bfnagenufecvh"]
+
+[ext_resource type="Script" uid="uid://drd2wmqj56i1r" path="res://game_manager.gd" id="1_yaehf"]
+[ext_resource type="PhysicsMaterial" uid="uid://dsv7q8qncxlf" path="res://table_mat.tres" id="2_0odxb"]
+[ext_resource type="Script" uid="uid://cbkkvfvrfaqvo" path="res://ball.gd" id="2_074og"]
+[ext_resource type="PackedScene" uid="uid://pnlmmh6b21mc" path="res://Assets/PoolTable.blend" id="3_lswn8"]
+[ext_resource type="PackedScene" uid="uid://dnpnc65mkihn" path="res://Assets/CueBall.blend" id="5_a6jrf"]
+[ext_resource type="PhysicsMaterial" uid="uid://j06ufkdnkmpb" path="res://ball_mat.tres" id="6_xuqvo"]
+[ext_resource type="PackedScene" uid="uid://ddp3v3jv2x2x5" path="res://Assets/PoolBall1.blend" id="7_qsp4k"]
+[ext_resource type="PackedScene" uid="uid://bdwopsvbxg6sn" path="res://Assets/PoolBall2.blend" id="8_kq58d"]
+[ext_resource type="PackedScene" uid="uid://boku7gq7phlmd" path="res://Assets/PoolBall3.blend" id="9_seu75"]
+[ext_resource type="PackedScene" uid="uid://bjgmfpmxwl4kw" path="res://Assets/PoolBall4.blend" id="10_htxhm"]
+[ext_resource type="PackedScene" uid="uid://cpvdpn1syr878" path="res://Assets/PoolBall5.blend" id="11_jq2sk"]
+[ext_resource type="PackedScene" uid="uid://dm5vpmpm1qkpm" path="res://Assets/PoolBall6.blend" id="12_4k2k6"]
+[ext_resource type="PackedScene" uid="uid://5jdcpawx40jv" path="res://Assets/PoolBall7.blend" id="13_0rl1p"]
+[ext_resource type="PackedScene" uid="uid://bh406eqgupryg" path="res://Assets/PoolBall8.blend" id="14_ok6jj"]
+[ext_resource type="PackedScene" uid="uid://8grwsfw8yjtp" path="res://Assets/PoolBall9.blend" id="15_facbu"]
+[ext_resource type="PackedScene" uid="uid://c0nttju5ctsd2" path="res://Assets/PoolBall10.blend" id="16_b1qrp"]
+[ext_resource type="PackedScene" uid="uid://bpevdjlrq7xmi" path="res://Assets/PoolBall11.blend" id="17_come4"]
+[ext_resource type="PackedScene" uid="uid://c6kdcj5aex143" path="res://Assets/PoolBall12.blend" id="18_h8e4i"]
+[ext_resource type="PackedScene" uid="uid://c447cmdkeyu2i" path="res://Assets/PoolBall13.blend" id="19_4lmeg"]
+[ext_resource type="PackedScene" uid="uid://cy8jyk7xqweek" path="res://Assets/PoolBall14.blend" id="20_0cp0l"]
+[ext_resource type="PackedScene" uid="uid://cllwnai1x1xor" path="res://Assets/PoolBall15.blend" id="21_d2t1y"]
+[ext_resource type="Script" uid="uid://cx4kf3cb1j77e" path="res://pocket.gd" id="22_gngh3"]
+[ext_resource type="PhysicsMaterial" uid="uid://uor3mqe87wu2" path="res://cue_mat.tres" id="23_0n3wm"]
+[ext_resource type="Script" uid="uid://boht2r02epa3j" path="res://cue_stick.gd" id="24_qnost"]
+[ext_resource type="PackedScene" uid="uid://cu24eigh5b52u" path="res://Assets/PoolStick.blend" id="25_wnkbs"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_f6a44"]
+size = Vector3(1.2295837, 0.2833252, 2.512909)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_0cbny"]
+size = Vector3(1.215332, 0.5317383, 2.4550018)
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_mu0o7"]
+radius = 0.02873194
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_8gg71"]
+radius = 0.029172098
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_duyru"]
+radius = 0.028954487
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_d3l7i"]
+radius = 0.028983649
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_rjmkw"]
+radius = 0.028379893
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_0rpcx"]
+radius = 0.029925492
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_qb0ow"]
+radius = 0.032429803
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_8hwsd"]
+radius = 0.029217815
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_bx5h0"]
+radius = 0.03024933
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_d2c3w"]
+radius = 0.0288679
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_5w8g8"]
+radius = 0.030994987
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_oj7aj"]
+radius = 0.028237533
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_4ijrw"]
+radius = 0.029308476
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_7lfnm"]
+radius = 0.02897235
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_0cygn"]
+radius = 0.03134548
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_0n88p"]
+radius = 0.03450511
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_yp2mx"]
+radius = 0.049316406
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_n6kgl"]
+radius = 0.04296875
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_67fmd"]
+radius = 0.046875
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_arthh"]
+radius = 0.05859375
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_rfeah"]
+radius = 0.06542969
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_a0n2r"]
+radius = 0.06738281
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_sisxd"]
+height = 1.0279541
+radius = 0.0053710938
+
+[node name="Main" type="Node3D" unique_id=1132706812]
+script = ExtResource("1_yaehf")
+
+[node name="Table" type="RigidBody3D" parent="." unique_id=940246700]
+physics_material_override = ExtResource("2_0odxb")
+
+[node name="PoolTable" parent="Table" unique_id=940241200 instance=ExtResource("3_lswn8")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0015007257, -0.012279153, -0.003058076)
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Table" unique_id=1900461944]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.00032043457, -0.124886155, 0.03010559)
+mesh = SubResource("BoxMesh_f6a44")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Table" unique_id=639967141]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.014892578, -0.23413086, 0.053337097)
+shape = SubResource("BoxShape3D_0cbny")
+
+[node name="CueBall" type="RigidBody3D" parent="." unique_id=821210042]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.027138352)
+mass = 0.165
+continuous_cd = true
+linear_damp = 0.04
+script = ExtResource("2_074og")
+is_cue_ball = true
+
+[node name="CueBall" parent="CueBall" unique_id=1609175332 instance=ExtResource("5_a6jrf")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.07684243, 0.45777893)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="CueBall" unique_id=318434633]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0002847258, 0.07618238, 0.45777136)
+shape = SubResource("SphereShape3D_mu0o7")
+
+[node name="Balls" type="Node3D" parent="." unique_id=1823418350]
+
+[node name="Ball1" type="RigidBody3D" parent="Balls" unique_id=1929953790]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.0145262405, 0.052008405, -0.3426094)
+mass = 0.165
+physics_material_override = ExtResource("6_xuqvo")
+continuous_cd = true
+linear_damp = 0.4
+script = ExtResource("2_074og")
+
+[node name="PoolBall1" parent="Balls/Ball1" unique_id=495334330 instance=ExtResource("7_qsp4k")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.01165916, 0.0022786483, 0.019188821)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Balls/Ball1" unique_id=803928141]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.01290302, 0.0012939498, 0.021819293)
+shape = SubResource("SphereShape3D_8gg71")
+
+[node name="Ball2" type="RigidBody3D" parent="Balls" unique_id=37722273]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.03341113, 0.019471094, -0.38324583)
+mass = 0.165
+physics_material_override = ExtResource("6_xuqvo")
+continuous_cd = true
+linear_damp = 0.4
+script = ExtResource("2_074og")
+
+[node name="PoolBall2" parent="Balls/Ball2" unique_id=1311571340 instance=ExtResource("8_kq58d")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.03201908, -0.00047561526)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Balls/Ball2" unique_id=2136891649]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.032476127, 0)
+shape = SubResource("SphereShape3D_duyru")
+
+[node name="Ball3" type="RigidBody3D" parent="Balls" unique_id=511395068]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.02763319, 0.05141145, -0.38289955)
+mass = 0.165
+physics_material_override = ExtResource("6_xuqvo")
+continuous_cd = true
+linear_damp = 0.4
+script = ExtResource("2_074og")
+
+[node name="PoolBall3" parent="Balls/Ball3" unique_id=2041697564 instance=ExtResource("9_seu75")]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Balls/Ball3" unique_id=569626547]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 1.50203705e-05)
+shape = SubResource("SphereShape3D_d3l7i")
+
+[node name="Ball4" type="RigidBody3D" parent="Balls" unique_id=1421893796]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.09157121, 0.06706174, -0.4370045)
+mass = 0.165
+physics_material_override = ExtResource("6_xuqvo")
+continuous_cd = true
+linear_damp = 0.4
+script = ExtResource("2_074og")
+
+[node name="PoolBall4" parent="Balls/Ball4" unique_id=223169202 instance=ExtResource("10_htxhm")]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Balls/Ball4" unique_id=173285176]
+shape = SubResource("SphereShape3D_rjmkw")
+
+[node name="Ball5" type="RigidBody3D" parent="Balls" unique_id=1405463101]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.04725729, 0.06256713, -0.4380333)
+mass = 0.165
+physics_material_override = ExtResource("6_xuqvo")
+continuous_cd = true
+linear_damp = 0.4
+script = ExtResource("2_074og")
+
+[node name="PoolBall5" parent="Balls/Ball5" unique_id=1359606683 instance=ExtResource("11_jq2sk")]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Balls/Ball5" unique_id=653326852]
+shape = SubResource("SphereShape3D_0rpcx")
+
+[node name="Ball6" type="RigidBody3D" parent="Balls" unique_id=1430845034]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.02536355, 0.06858994, -0.44778946)
+mass = 0.165
+physics_material_override = ExtResource("6_xuqvo")
+continuous_cd = true
+linear_damp = 0.4
+script = ExtResource("2_074og")
+
+[node name="PoolBall6" parent="Balls/Ball6" unique_id=1240796437 instance=ExtResource("12_4k2k6")]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Balls/Ball6" unique_id=1388157336]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.00044202805)
+shape = SubResource("SphereShape3D_qb0ow")
+
+[node name="Ball7" type="RigidBody3D" parent="Balls" unique_id=627566819]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.077528834, 0.08135511, -0.5081735)
+mass = 0.165
+physics_material_override = ExtResource("6_xuqvo")
+continuous_cd = true
+linear_damp = 0.4
+script = ExtResource("2_074og")
+
+[node name="PoolBall7" parent="Balls/Ball7" unique_id=1669916785 instance=ExtResource("13_0rl1p")]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Balls/Ball7" unique_id=1862430426]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.001131177, 0, 0)
+shape = SubResource("SphereShape3D_8hwsd")
+
+[node name="Ball8" type="RigidBody3D" parent="Balls" unique_id=493302380]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.020104617, 0.06525095, -0.50809026)
+mass = 0.165
+physics_material_override = ExtResource("6_xuqvo")
+continuous_cd = true
+linear_damp = 0.4
+script = ExtResource("2_074og")
+
+[node name="PoolBall8" parent="Balls/Ball8" unique_id=1733535758 instance=ExtResource("14_ok6jj")]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Balls/Ball8" unique_id=1987171496]
+shape = SubResource("SphereShape3D_bx5h0")
+
+[node name="Ball9" type="RigidBody3D" parent="Balls" unique_id=540196593]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.06295678, 0.08221541, -0.5084128)
+mass = 0.165
+physics_material_override = ExtResource("6_xuqvo")
+continuous_cd = true
+linear_damp = 0.4
+script = ExtResource("2_074og")
+
+[node name="PoolBall9" parent="Balls/Ball9" unique_id=1767109377 instance=ExtResource("15_facbu")]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Balls/Ball9" unique_id=769298635]
+shape = SubResource("SphereShape3D_d2c3w")
+
+[node name="Ball10" type="RigidBody3D" parent="Balls" unique_id=694617336]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.13753763, 0.08584577, -0.5069469)
+mass = 0.165
+physics_material_override = ExtResource("6_xuqvo")
+continuous_cd = true
+linear_damp = 0.165
+script = ExtResource("2_074og")
+
+[node name="PoolBall10" parent="Balls/Ball10" unique_id=1570988793 instance=ExtResource("16_b1qrp")]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Balls/Ball10" unique_id=1471781693]
+shape = SubResource("SphereShape3D_5w8g8")
+
+[node name="Ball11" type="RigidBody3D" parent="Balls" unique_id=2105910295]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.19211343, 0.072885424, -0.55788785)
+mass = 0.165
+physics_material_override = ExtResource("6_xuqvo")
+continuous_cd = true
+linear_damp = 0.4
+script = ExtResource("2_074og")
+
+[node name="PoolBall11" parent="Balls/Ball11" unique_id=1425284760 instance=ExtResource("17_come4")]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Balls/Ball11" unique_id=49954543]
+shape = SubResource("SphereShape3D_oj7aj")
+
+[node name="Ball12" type="RigidBody3D" parent="Balls" unique_id=111084855]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.113137394, 0.06410523, -0.5756477)
+mass = 0.165
+physics_material_override = ExtResource("6_xuqvo")
+continuous_cd = true
+linear_damp = 0.4
+script = ExtResource("2_074og")
+
+[node name="PoolBall12" parent="Balls/Ball12" unique_id=1825889604 instance=ExtResource("18_h8e4i")]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Balls/Ball12" unique_id=443430635]
+shape = SubResource("SphereShape3D_4ijrw")
+
+[node name="Ball13" type="RigidBody3D" parent="Balls" unique_id=1390401786]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.015891194, 0.10007447, -0.5679365)
+mass = 0.165
+physics_material_override = ExtResource("6_xuqvo")
+continuous_cd = true
+linear_damp = 0.4
+script = ExtResource("2_074og")
+
+[node name="PoolBall13" parent="Balls/Ball13" unique_id=1419162677 instance=ExtResource("19_4lmeg")]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Balls/Ball13" unique_id=1239585503]
+shape = SubResource("SphereShape3D_7lfnm")
+
+[node name="Ball14" type="RigidBody3D" parent="Balls" unique_id=1683864736]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.052165926, 0.10291472, -0.56217515)
+mass = 0.165
+physics_material_override = ExtResource("6_xuqvo")
+continuous_cd = true
+linear_damp = 0.4
+script = ExtResource("2_074og")
+
+[node name="PoolBall14" parent="Balls/Ball14" unique_id=1527655836 instance=ExtResource("20_0cp0l")]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Balls/Ball14" unique_id=1373712223]
+shape = SubResource("SphereShape3D_0cygn")
+
+[node name="Ball15" type="RigidBody3D" parent="Balls" unique_id=1203878170]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.13145134, 0.036066398, -0.5857314)
+mass = 0.165
+physics_material_override = ExtResource("6_xuqvo")
+continuous_cd = true
+linear_damp = 0.4
+script = ExtResource("2_074og")
+
+[node name="PoolBall15" parent="Balls/Ball15" unique_id=1522039548 instance=ExtResource("21_d2t1y")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.020434648, 0.021617763, 0.02342885)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Balls/Ball15" unique_id=1231923100]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0025069714, 0.0113886, 0.009443849)
+shape = SubResource("SphereShape3D_0n88p")
+
+[node name="Pockets" type="Node3D" parent="." unique_id=1693111896]
+
+[node name="Area3D" type="Area3D" parent="Pockets" unique_id=36123765]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.59916645, 0.07298842, 1.250488)
+script = ExtResource("22_gngh3")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Pockets/Area3D" unique_id=1279033303]
+shape = SubResource("CylinderShape3D_yp2mx")
+
+[node name="Area3D2" type="Area3D" parent="Pockets" unique_id=2048205723]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.63620156, 0, 0)
+script = ExtResource("22_gngh3")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Pockets/Area3D2" unique_id=187614793]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.02581191, 0, 0)
+shape = SubResource("CylinderShape3D_n6kgl")
+
+[node name="Area3D3" type="Area3D" parent="Pockets" unique_id=109616129]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.63825405, 0, 0)
+script = ExtResource("22_gngh3")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Pockets/Area3D3" unique_id=666273883]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.05749762, 0, 0)
+shape = SubResource("CylinderShape3D_67fmd")
+
+[node name="Area3D4" type="Area3D" parent="Pockets" unique_id=1001501577]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.6045869, 0.05780261, 1.2433896)
+script = ExtResource("22_gngh3")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Pockets/Area3D4" unique_id=132836571]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.014864087, 0, 0.009408593)
+shape = SubResource("CylinderShape3D_arthh")
+
+[node name="Area3D5" type="Area3D" parent="Pockets" unique_id=1609067493]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.63373387, 0, -1.1794641)
+script = ExtResource("22_gngh3")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Pockets/Area3D5" unique_id=1182649912]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.036800206, 0, 0.0019488335)
+shape = SubResource("CylinderShape3D_rfeah")
+
+[node name="Area3D6" type="Area3D" parent="Pockets" unique_id=1713972410]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.5569586, 0, -1.1917582)
+script = ExtResource("22_gngh3")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Pockets/Area3D6" unique_id=1441403727]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.036064446, 0, 0.010481596)
+shape = SubResource("CylinderShape3D_a0n2r")
+
+[node name="Camera3D" type="Camera3D" parent="." unique_id=2129168719]
+transform = Transform3D(0.0017452986, 0.99999845, 4.371132e-08, 0, -4.371139e-08, 1, 0.99999845, -0.0017452986, -7.6289426e-11, 0.099, 1.053, 0.004)
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=1095388270]
+transform = Transform3D(1, 0, 0, 0, 0.2419219, 0.9702957, 0, -0.9702957, 0.2419219, 0, 4.8448477, 1.5719814)
+
+[node name="PoolStick" type="RigidBody3D" parent="." unique_id=1771665635]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.08826232)
+mass = 0.55
+physics_material_override = ExtResource("23_0n3wm")
+gravity_scale = 0.0
+script = ExtResource("24_qnost")
+
+[node name="PoolStick" parent="PoolStick" unique_id=1414933576 instance=ExtResource("25_wnkbs")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.7654347, 3.2979932)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="PoolStick" unique_id=1560609262]
+transform = Transform3D(0.9999956, 7.79082e-05, 0.0029751924, 0.0029757062, -0.007741533, -0.9999656, -5.4872977e-05, 0.99997014, -0.0077417307, -0.0011761906, 0.7699248, 3.4249191)
+shape = SubResource("CylinderShape3D_sisxd")
